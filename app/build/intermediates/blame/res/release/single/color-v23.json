@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/release/color-v23/abc_color_highlight_material.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/color-v23/abc_color_highlight_material.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/release/color-v23/abc_color_highlight_material.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/color-v23/abc_color_highlight_material.xml"
+    }
+]

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:descendantFocusability="afterDescendants"
+    android:focusableInTouchMode="true"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <android.support.v7.widget.Toolbar
+        android:id="@+id/action_toolbar_whatsnew"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:gravity=""
+        android:background="@drawable/top_menu">
+
+
+        <TextView
+            android:id="@+id/toolbar_title_whatsnew"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="left"
+            android:text="Toolbar Title"
+            android:textSize="18dp" />
+
+    </android.support.v7.widget.Toolbar>
+
+
+    <android.support.design.widget.TabLayout
+        android:id="@+id/tablayout_whatsnew"
+        style="@style/MyCustomTabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="50dip"
+        android:layout_below="@+id/action_toolbar_whatsnew"
+        app:tabBackground="@drawable/tablayout_selector"
+        app:tabGravity="fill"
+        app:tabIndicatorColor="#919191"
+        app:tabMode="fixed">
+
+    </android.support.design.widget.TabLayout>
+
+    <android.support.v4.view.ViewPager
+
+        android:id="@+id/pagerservice_whatsnew"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/tablayout_whatsnew">
+
+    </android.support.v4.view.ViewPager>
+
+</RelativeLayout>

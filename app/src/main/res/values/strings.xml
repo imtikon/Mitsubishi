@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">MITSUBISHI</string>
+    <string name="action_settings">Settings</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="home">Home</string>
+    <string name="sales">Cars</string>
+    <string name="sedan15">SEDAN-2015</string>
+    <string name="pdf">PDF Download</string>
+    <string name="some_string">WHATS NEW</string>
+    <string name="service">SERVICE</string>
+    <string name="AboutUs">About Us</string>
+
+    <string name="alert_title11">Loading</string>
+    <string name="alert_title12">File is Downloading</string>
+
+    <string name="mitsu">Mitsubishi Motors Corporation is a multinational automotive manufacturer headquartered in Minato, Tokyo, Japan.Mitsubishi Motors was the sixth biggest Japanese automaker and the sixteenth biggest worldwide by production.</string>
+    <string name="title_activity_maps">Map</string>
+    <string name="title_activity_maps_activity_demo">Map</string>
+    <string name="color_tab">#ffffff</string>
+    <string name="gms_value">AIzaSyCfysJwiip3BG2ctsw1_CO6vl3lKOBo3zI</string>
+    <string name="gms_value_nd"> AIzaSyBSPPPt4v37i4EXZ7Txe-gQ3SJVbbWZDfI</string>
+    <string name="abotus_text">Rangs Limited is the sole distributor of Mitsubishi Motors Corporation, assembling and importing passenger and light commercial vehicles.</string>
+    <string name="aboutus_textt">Overview of Rangs Limited:\n\n• RANGS Limited is the exclusive distributor of Mitsubishi Motors in Bangladesh\n•It signed agreement with the Pragoti Industries Ltd (A state owned Enterprise) to assemble Pajero Sport with collaboration with Mitsubishi Motors Corporation.
+                                \n• Extensive market campaigns have been conducted through motor shows, sponsoring golf tournaments and other regular ATLs’
+                                \n• 9 different models in Bangladesh market
+                                \n• World class after sales service
+                                \n• Genuine spare parts
+                                \n• Display and service centers both in Dhaka and Chittagong.</string>
+    <string name="aboutus_middle">Market Share of MMC:
+                                    \n\nTotal demand for passenger vehicles in Bangladesh is approximately 25000 units per year. In which there are three broad categories, eg-
+                                    \n1. Brand New
+                                    \n2. Reconditioned
+                                    \n3. Used</string>
+
+    <string name="aboutus_bottom">Rangs Limited sells brand new vehicles only, where the total number of approximate yearly sales is 1000 units.\n
+                                  And this triumph made this brand a NUMBER 01 BRAND in Bangladesh in Brand New car segment.\n
+                                  RANGS LIMITED believes in customer satisfaction and this is evident from the dedication of staffs and management.\nTo maintain standards, regular capacity-building training is provided for the work force.\nTwo modern showrooms have also been set-up to allow customers maximum access to Mitsubishi products.</string>
+
+    <string-array name="location">
+        <item>Preferred Servicing Location</item>
+        <item>Dhaka</item>
+        <item>Chittagong</item>
+    </string-array>
+
+
+
+</resources>

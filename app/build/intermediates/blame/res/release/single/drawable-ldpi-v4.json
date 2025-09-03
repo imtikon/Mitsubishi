@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/release/drawable-ldpi-v4/mapback.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-ldpi/mapback.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/release/drawable-ldpi-v4/map_static_final.jpg",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-ldpi/map_static_final.jpg"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/release/drawable-ldpi-v4/map_static_final.jpg",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-ldpi/map_static_final.jpg"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/release/drawable-ldpi-v4/mapback.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-ldpi/mapback.png"
+    }
+]

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<GridView
+    android:id="@+id/gridView2"
+    android:layout_width="wrap_content"
+    android:layout_height="fill_parent"
+    android:horizontalSpacing="8dp"
+    android:numColumns="2"
+    android:gravity="center"
+    android:scrollbarStyle="outsideOverlay"
+    android:scrollbars="vertical"
+    android:verticalScrollbarPosition="right"
+    android:padding="8dp"
+    android:verticalSpacing="8dp"
+    android:clipToPadding="false"
+    android:stretchMode="columnWidth"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    </GridView>

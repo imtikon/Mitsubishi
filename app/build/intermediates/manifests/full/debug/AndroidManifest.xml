@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.mobioapp.mitsubishi"
+    android:versionCode="1"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="14"
+        android:targetSdkVersion="23" />
+
+    <uses-feature
+        android:glEsVersion="0x00020000"
+        android:required="true" />
+
+    <permission
+        android:name="com.mobioapp.mitsubishi.permission.MAPS_RECEIVE"
+        android:protectionLevel="signature" />
+
+    <uses-permission android:name="com.example.mitsubishicar.permission.MAPS_RECEIVE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_GSERVICES" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+
+    <!-- Optional permission for App measurement to run. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- Permissions required for GCM -->
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+    <uses-permission android:name="android.permission.USE_CREDENTIALS" />
+
+    <application
+        android:name="android.support.multidex.MultiDexApplication"
+        android:allowBackup="true"
+        android:icon="@drawable/applogo"
+        android:label="@string/app_name"
+        android:theme="@style/CustomActionBarTheme" >
+>
+        <activity
+            android:name="com.mobioapp.mitsubishi.Splash"
+            android:theme="@style/AppThemeBar" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.mobioapp.mitsubishi.PiccasoClick"
+            android:screenOrientation="landscape"
+            android:theme="@style/MyBar" />
+        <activity
+            android:name="com.mobioapp.mitsubishi.MitsuBishiApp"
+            android:label="@string/sedan15"
+            android:screenOrientation="portrait"
+            android:theme="@style/MyBar"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name="com.mobioapp.mitsubishi.Home"
+            android:screenOrientation="portrait"
+            android:theme="@style/MyBar" />
+        <activity
+            android:name="com.mobioapp.mitsubishi.Cars"
+            android:screenOrientation="portrait"
+            android:theme="@style/MyBar" />
+        <activity
+            android:name="com.mobioapp.mitsubishi.VideoLandscape"
+            android:screenOrientation="landscape"
+            android:theme="@style/MyBar" />
+        <activity
+            android:name="com.mobioapp.mitsubishi.FaceTwit"
+            android:screenOrientation="portrait"
+            android:theme="@style/MyBar" />
+        <activity
+            android:name="com.mobioapp.mitsubishi.Pdfread"
+            android:label="@string/pdf" />
+        <activity
+            android:name="com.mobioapp.mitsubishi.WhatsNewFragment"
+            android:screenOrientation="portrait"
+            android:theme="@style/MyBar" />
+        <activity
+            android:name="com.mobioapp.mitsubishi.Services"
+            android:theme="@style/MyBar"
+            android:windowSoftInputMode="adjustPan" />
+        <activity
+            android:name="com.mobioapp.mitsubishi.AboutUs"
+            android:label="@string/AboutUs"
+            android:theme="@style/MyBar" />
+        <activity
+            android:name="com.mobioapp.mitsubishi.WhatsNewActivity"
+            android:theme="@style/MyBar" />
+        <activity android:name="com.mobioapp.mitsubishi.TalkToUs" />
+        <activity
+            android:name="com.mobioapp.mitsubishi.FeedBackAct"
+            android:theme="@style/MyBar"
+            android:windowSoftInputMode="adjustPan" />
+
+        <meta-data
+            android:name="com.google.android.maps.v2.API_KEY"
+            android:value="@string/gms_value" />
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+        <!--
+             The API key for Google Maps-based APIs is defined as a string resource.
+             (See the file "res/values/google_maps_api.xml").
+             Note that the API key is linked to the encryption key used to sign the APK.
+             You need a different API key for each encryption key, including the release key that is used to
+             sign the APK for publishing.
+             You can define the keys for the debug and release targets in src/debug/ and src/release/.
+
+//AIzaSyA74hcBqBx7FYyQWSma8mFBrgXjmmA3FgA vhai api
+
+             //AIzaSyBZnPfcvJ0W684r6vwYlYe2OivuAg_atYg
+
+             //AIzaSyC1W268HaEn2auVokex1tRt9_m4lPoQ9E0
+        -->
+
+
+        <!--
+             The API key for Google Maps-based APIs is defined as a string resource.
+             (See the file "res/values/google_maps_api.xml").
+             Note that the API key is linked to the encryption key used to sign the APK.
+             You need a different API key for each encryption key, including the release key that is used to
+             sign the APK for publishing.
+             You can define the keys for the debug and release targets in src/debug/ and src/release/. 
+        -->
+
+        <provider
+            android:name="com.google.android.gms.measurement.AppMeasurementContentProvider"
+            android:authorities="com.mobioapp.mitsubishi.google_measurement_service"
+            android:exported="false" />
+
+        <receiver
+            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+            android:enabled="true" >
+            <intent-filter>
+                <action android:name="com.google.android.gms.measurement.UPLOAD" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementService"
+            android:enabled="true"
+            android:exported="false" /> <!-- Include the AdActivity and InAppPurchaseActivity configChanges and themes. -->
+        <activity
+            android:name="com.google.android.gms.ads.AdActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+            android:theme="@android:style/Theme.Translucent" />
+        <activity
+            android:name="com.google.android.gms.ads.purchase.InAppPurchaseActivity"
+            android:theme="@style/Theme.IAPTheme" />
+        <activity
+            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+    </application>
+
+</manifest>

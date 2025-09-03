@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f2f2f2"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="50dp">
+
+        <EditText
+            android:id="@+id/queryname"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/small_back"
+            android:hint="NAME*"
+            android:padding="10dp"
+            android:textColor="#666666"
+            android:textColorHint="#666666">
+
+            <requestFocus />
+        </EditText>
+
+        <EditText
+            android:id="@+id/query_email"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/small_back"
+            android:hint="E-MAIL*"
+            android:padding="10dp"
+            android:textColor="#666666"
+            android:textColorHint="#666666" />
+
+        <EditText
+            android:id="@+id/query_phone"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/small_back"
+            android:hint="PHONE NUMBER*"
+            android:padding="10dp"
+            android:textColor="#666666"
+            android:textColorHint="#666666" />
+
+        <EditText
+            android:id="@+id/query_model"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/small_back"
+            android:hint="VEHICLE MODEL*"
+            android:padding="10dp"
+            android:textColor="#666666"
+            android:textColorHint="#666666" />
+
+        <EditText
+            android:id="@+id/query_registration_number"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/small_back"
+            android:hint="REGISTRATION NUMBER*"
+            android:padding="10dp"
+            android:textColor="#666666"
+            android:textColorHint="#666666" />
+
+
+        <EditText
+            android:id="@+id/query_chesis_number"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/small_back"
+            android:hint="CHASSIS NUMBER*"
+            android:padding="10dp"
+            android:textColor="#666666"
+            android:textColorHint="#666666" />
+
+        <EditText
+            android:id="@+id/query_odometer_running"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/small_back"
+            android:hint="ODOMETER RUNNING*"
+            android:padding="10dp"
+            android:textColor="#666666"
+            android:textColorHint="#666666" />
+
+
+        <EditText
+
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:inputType="date"
+            android:ems="10"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/small_back"
+            android:hint="PREFERRED DATE*"
+            android:padding="10dp"
+            android:textColor="#666666"
+            android:textColorHint="#666666"
+            android:id="@+id/query_date" />
+
+        <EditText
+            android:id="@+id/query_comments"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/big_black"
+            android:hint="COMMENTS*"
+            android:lines="3"
+            android:padding="10dp"
+            android:textColor="#666666"
+            android:textColorHint="#666666" />
+
+
+        <Spinner
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:id="@+id/spinner_location"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/small_back"
+            android:padding="10dp"/>
+
+        <Button
+            android:id="@+id/querybuttonsend"
+            android:layout_width="120dp"
+            android:layout_height="40dp"
+            android:layout_gravity="right"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/send_selector_query" />
+
+    </LinearLayout>
+</ScrollView>

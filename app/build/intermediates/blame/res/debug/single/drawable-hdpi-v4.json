@@ -1,0 +1,1602 @@
+[
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/feedback_selector_tab.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/feedback_selector_tab.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/you.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/you.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_light_focused.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_light_focused.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_textfield_search_default_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_off_mono_dark.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_off_mono_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_dark_disabled.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_dark_disabled.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/rightarrow_selector.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/rightarrow_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_scrubber_control_to_pressed_mtrl_000.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_disabled.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_dark_disabled.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/sale_white.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/sale_white.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_on_0_light.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_on_0_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_dark_pressed.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_dark_pressed.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_selector_disabled_holo_light.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_selector_disabled_holo_light.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/powered_by_google_dark.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-location/8.3.0/res/drawable-hdpi/powered_by_google_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_light_normal.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_light_normal.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/whats_new_pressed.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/whats_new_pressed.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_on_2_mono_dark.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_on_2_mono_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/list_item_text.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/list_item_text.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_pressed.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_dark_pressed.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/cast_ic_notification_1.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-cast/8.3.0/res/drawable-hdpi/cast_ic_notification_1.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/sale_pressed.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/sale_pressed.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/feedback.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/feedback.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_light_normal.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_light_normal.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_light_disabled.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_light_disabled.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_selectall_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_selector_disabled_holo_light.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_selector_disabled_holo_light.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_dark_normal.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_dark_normal.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/web_selector.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/web_selector.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_on_1_mono_dark.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_on_1_mono_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_normal.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_dark_normal.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_switch_to_on_mtrl_00012.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/power_white.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/power_white.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_light_disabled.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_light_disabled.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/whats_new_pressed.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/whats_new_pressed.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_check_to_on_mtrl_000.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/map_pointer.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/map_pointer.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/aboutus_selector_tab.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/aboutus_selector_tab.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/right_arrow.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/right_arrow.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_tab_indicator_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_light_pressed.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_light_pressed.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/back_new.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/back_new.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_radio_to_on_mtrl_000.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_menu_hardkey_panel_mtrl_mult.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/imageview_border.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/imageview_border.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_light_normal.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_light_normal.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_disabled_light.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_disabled_light.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_launcher.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_scrubber_primary_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_dark_pressed.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_dark_pressed.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_play_light.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_play_light.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_switch_to_on_mtrl_00001.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_dark_pressed.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_dark_pressed.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/service_pressed.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/service_pressed.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/fb_and_web_url_pressed.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/fb_and_web_url_pressed.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_spinner_mtrl_am_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_pressed.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_dark_pressed.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_copy_mtrl_am_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/send_query.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/send_query.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_pause_light.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_pause_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/top_bar_logo.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/top_bar_logo.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/car.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/car.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/gradient_with_border.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/gradient_with_border.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_commit_search_api_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_play_light.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_play_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_search_api_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_search_api_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_rating_star_on_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_rating_star_on_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_disabled.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_dark_disabled.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/feedback_pressed.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/feedback_pressed.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_light_pressed.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_light_pressed.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/back_new.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/back_new.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_dark_normal.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_dark_normal.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_dark_pressed.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_dark_pressed.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/top_bar_logo.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/top_bar_logo.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/powered_by_google_light.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-location/8.3.0/res/drawable-hdpi/powered_by_google_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_launcher.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_on_2_light.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_on_2_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_light_focused.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_light_focused.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/text_import_box.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/text_import_box.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/performance_white.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/performance_white.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/home_text_color.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/home_text_color.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/map_static_final.jpg",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/map_static_final.jpg"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_scrubber_control_off_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_on_mono_dark.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_on_mono_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/service_pressed.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/service_pressed.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/power_white.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/power_white.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_on_0_light.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_on_0_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/aboutus_selector_tab.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/aboutus_selector_tab.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_light_focused.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_light_focused.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/map_pointer.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/map_pointer.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_light_focused.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_light_focused.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/feedback.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/feedback.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_plusone_standard_off_client.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-plus/8.3.0/res/drawable-hdpi/ic_plusone_standard_off_client.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/yoularge.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/yoularge.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_rating_star_off_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_rating_star_off_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/rightarrow_selector.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/rightarrow_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/feedback_selector_tab.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/feedback_selector_tab.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_dark_pressed.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_dark_pressed.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/talk_to_us.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/talk_to_us.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_pressed_holo_light.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_pressed_holo_light.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_light_normal.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_light_normal.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_play.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_play.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/send_select.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/send_select.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_plusone_small_off_client.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-plus/8.3.0/res/drawable-hdpi/ic_plusone_small_off_client.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ab_share_pack_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/cast_ic_notification_0.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-cast/8.3.0/res/drawable-hdpi/cast_ic_notification_0.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/sales_selector.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/sales_selector.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/logo_resize.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/logo_resize.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/home_text_color.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/home_text_color.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/big_black.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/big_black.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_divider_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_normal.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_dark_normal.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_plusone_medium_off_client.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-plus/8.3.0/res/drawable-hdpi/ic_plusone_medium_off_client.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_switch_track_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/performance_white.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/performance_white.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/web_selector.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/web_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_scrubber_track_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/send_selector_query.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/send_selector_query.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/applogo.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/applogo.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_scrubber_control_to_pressed_mtrl_005.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_cab_background_top_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_menu_hardkey_panel_mtrl_mult.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_on_0_mono_dark.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_on_0_mono_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_dark_pressed.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_dark_pressed.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/cast_ic_notification_2.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-cast/8.3.0/res/drawable-hdpi/cast_ic_notification_2.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/yoularge.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/yoularge.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/s2.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/s2.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_dark_disabled.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_dark_disabled.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_dark_disabled.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_dark_disabled.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/sales_selector_tab.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/sales_selector_tab.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_light.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_light.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_dark_focused.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_dark_focused.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_dark_focused.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_dark_focused.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_light_pressed.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_light_pressed.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/home_feedback_selected.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/home_feedback_selected.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/social_button_selector.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/social_button_selector.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_check_to_on_mtrl_015.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/list_item_selector.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/list_item_selector.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/query_msg.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/query_msg.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/map_pointer_show.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/map_pointer_show.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/rp.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/rp.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/map_pointer_me.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/map_pointer_me.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_setting_dark.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_setting_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_plusone_small_off_client.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-plus/8.3.0/res/drawable-hdpi/ic_plusone_small_off_client.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/load_src_img.jpg",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/load_src_img.jpg"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/splash_white.jpg",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/splash_white.jpg"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_voice_search_api_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_voice_search_api_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/dl.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/dl.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/aboutus_selector.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/aboutus_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/arrow_normal.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/arrow_normal.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/send_selector_query.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/send_selector_query.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_on_0_mono_dark.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_on_0_mono_dark.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_ab_back_mtrl_am_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_ab_back_mtrl_am_alpha.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_radio_to_on_mtrl_015.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/download_complete.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/download_complete.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/right_arrow.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/right_arrow.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_000.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_radio_to_on_mtrl_000.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_light_focused.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_light_focused.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/logo_resize.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/logo_resize.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_on_1_light.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_on_1_light.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/about_us.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/about_us.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_scrubber_control_to_pressed_mtrl_005.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/sale_pressed.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/sale_pressed.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_light_disabled.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_light_disabled.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_cut_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/break_white.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/break_white.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/home_feedback.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/home_feedback.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/restaurants_speech_bubble.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/restaurants_speech_bubble.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/icon_success.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/icon_success.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/list_item_text.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/list_item_text.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/mr_ic_audio_vol.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/mr_ic_audio_vol.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/engine_white.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/engine_white.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/sales_selector.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/sales_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_ic_googleplayservices.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-basement/8.3.0/res/drawable-hdpi/common_ic_googleplayservices.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_selector_disabled_holo_dark.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_selector_disabled_holo_dark.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_light_normal.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_light_normal.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_share_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_textfield_activated_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/service.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/service.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/showroom.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/showroom.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_light_disabled.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_light_disabled.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/talk_to_us_pressed.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/talk_to_us_pressed.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/small_back.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/small_back.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/feedback_selector.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/feedback_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/sale.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/sale.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/aboutus_selector.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/aboutus_selector.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/cast_ic_notification_1.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-cast/8.3.0/res/drawable-hdpi/cast_ic_notification_1.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_dark_disabled.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_dark_disabled.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_textfield_search_activated_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/small_back.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/small_back.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/maproute.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/maproute.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_light_focused.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_light_focused.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/bottom_navi_active.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/bottom_navi_active.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_pressed_holo_dark.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_pressed_holo_dark.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/tablayout_selector.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/tablayout_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/query_msg.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/query_msg.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_go_search_api_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_go_search_api_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_spinner_mtrl_am_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_spinner_mtrl_am_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_off_light.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_off_light.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_cut_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_cut_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/tabstrip_selector.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/tabstrip_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_light_focused.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_light_focused.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_voice_search_api_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_voice_search_api_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/aboutus_white.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/aboutus_white.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/powered_by_google_dark.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-location/8.3.0/res/drawable-hdpi/powered_by_google_dark.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_longpressed_holo.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_longpressed_holo.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_on_light.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_on_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_textfield_default_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/sale_white.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/sale_white.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/servise_selector.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/servise_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/dl.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/dl.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/milege_white.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/milege_white.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/button_border.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/button_border.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_dark_disabled.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_dark_disabled.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/map_pointer_final.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/map_pointer_final.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/rm.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/rm.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/home_feedback.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/home_feedback.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_moreoverflow_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_moreoverflow_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/car.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/car.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_popup_background_mtrl_mult.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_popup_background_mtrl_mult.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/cast_ic_notification_on.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-cast/8.3.0/res/drawable-hdpi/cast_ic_notification_on.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_light_disabled.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_light_disabled.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/floating_call.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/floating_call.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/whatsnew_selector.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/whatsnew_selector.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_dark_focused.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_dark_focused.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_dark_focused.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_dark_focused.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_selectall_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/about_us_pressed.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/about_us_pressed.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_textfield_activated_mtrl_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_textfield_activated_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/top_bar_logo_resize.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/top_bar_logo_resize.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/whats_new.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/whats_new.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/dhanmondi.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/dhanmondi.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/fb_and_web_url.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/fb_and_web_url.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/homw_fb_url.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/homw_fb_url.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_light_disabled.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_light_disabled.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/bottom_navi_bg.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/bottom_navi_bg.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_disabled_mono_dark.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_disabled_mono_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/load_src_img.jpg",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/load_src_img.jpg"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_divider_mtrl_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_divider_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_light_pressed.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_light_pressed.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_full_open_on_phone.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-basement/8.3.0/res/drawable-hdpi/common_full_open_on_phone.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_plusone_standard_off_client.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-plus/8.3.0/res/drawable-hdpi/ic_plusone_standard_off_client.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_disabled_light.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_disabled_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ab_share_pack_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_dark.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_scrubber_control_to_pressed_mtrl_000.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/big_black.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/big_black.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/bottom_navi_active.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/bottom_navi_active.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_search_api_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_search_api_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_pressed_holo_dark.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_pressed_holo_dark.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_moreoverflow_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_moreoverflow_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_play_dark.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_play_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/rm.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/rm.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_focused.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_dark_focused.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/you.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/you.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_setting_light.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_setting_light.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_paste_mtrl_am_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/arrow_pressed.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/arrow_pressed.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/chitagong.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/chitagong.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_000.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_check_to_on_mtrl_000.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_light.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_light.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_textfield_default_mtrl_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_textfield_default_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/send_query.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/send_query.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_rating_star_off_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_rating_star_off_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_dark_normal.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_dark_normal.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_light_pressed.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_light_pressed.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/gradient_with_border.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/gradient_with_border.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_clear_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_clear_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_light_normal.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_light_normal.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/aboutus_white.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/aboutus_white.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/fb_and_web_url_pressed.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/fb_and_web_url_pressed.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_on_light.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_on_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/whatsnew_selector_tab.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/whatsnew_selector_tab.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/powered_by_google_light.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-location/8.3.0/res/drawable-hdpi/powered_by_google_light.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/white_with_border.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/white_with_border.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/chitagong.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/chitagong.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/top_menu.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/top_menu.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/map_pointer_final.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/map_pointer_final.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/icon_success.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/icon_success.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/white_with_border.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/white_with_border.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/map_pointer_show.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/map_pointer_show.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/whatsnew_selector.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/whatsnew_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/text_selector_slidingtab.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/text_selector_slidingtab.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_longpressed_holo.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_longpressed_holo.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_off_mono_dark.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_off_mono_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/dlbook.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/dlbook.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_dark_normal.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_dark_normal.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_icon_dark_normal.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_icon_dark_normal.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_play.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_play.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/map_pointer_me.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/map_pointer_me.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/talk_to_us.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/talk_to_us.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/top_menu.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/top_menu.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_play_dark.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_play_dark.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/servise_selector.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/servise_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/mapback.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/mapback.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/list_item_selector.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/list_item_selector.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_setting_light.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_setting_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_tab_indicator_mtrl_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_tab_indicator_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_pause.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_pause.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/milege_white.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/milege_white.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/bottom_navi_bg.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/bottom_navi_bg.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/service.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/service.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/break_white.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/break_white.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_go_search_api_mtrl_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_go_search_api_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_pause_dark.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_pause_dark.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_share_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_share_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_light_disabled.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_light_disabled.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/mr_ic_audio_vol.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/mr_ic_audio_vol.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_ic_googleplayservices.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-basement/8.3.0/res/drawable-hdpi/common_ic_googleplayservices.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_rating_star_on_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_rating_star_on_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_cab_background_top_mtrl_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_cab_background_top_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/text_import_box.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/text_import_box.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/dlbook.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/dlbook.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_scrubber_track_mtrl_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_scrubber_track_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/imageview_border.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/imageview_border.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/text_selector_slidingtab.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/text_selector_slidingtab.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/arrow_pressed.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/arrow_pressed.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/home_feedback_selected.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/home_feedback_selected.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_on_1_mono_dark.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_on_1_mono_dark.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_clear_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_clear_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/engine_white.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/engine_white.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_textfield_search_default_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/about_us_pressed.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/about_us_pressed.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/sale.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/sale.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/talk_to_us_pressed.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/talk_to_us_pressed.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_plusone_tall_off_client.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-plus/8.3.0/res/drawable-hdpi/ic_plusone_tall_off_client.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/dhanmondi.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/dhanmondi.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/mapback.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/mapback.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_pause_light.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_pause_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_disabled_mono_dark.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_disabled_mono_dark.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_light_disabled.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_light_disabled.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_on_2_light.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_on_2_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/feedback_pressed.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/feedback_pressed.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/maproute.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/maproute.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/social_button_selector.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/social_button_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/homw_fb_url.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/homw_fb_url.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_light_normal.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_light_normal.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_dark_disabled.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_dark_disabled.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_selector_disabled_holo_dark.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_selector_disabled_holo_dark.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_pause.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_pause.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_pause_dark.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_pause_dark.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_light_pressed.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_light_pressed.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_on_mono_dark.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_on_mono_dark.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/restaurants_speech_bubble.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/restaurants_speech_bubble.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/whatsnew_selector_tab.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/whatsnew_selector_tab.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_ab_back_mtrl_am_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_ab_back_mtrl_am_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/cast_ic_notification_2.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-cast/8.3.0/res/drawable-hdpi/cast_ic_notification_2.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_focused_holo.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_focused_holo.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/tablayout_selector.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/tablayout_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_plusone_tall_off_client.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-plus/8.3.0/res/drawable-hdpi/ic_plusone_tall_off_client.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_setting_dark.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_setting_dark.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_commit_search_api_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/button_border.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/button_border.xml"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_full_open_on_phone.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-basement/8.3.0/res/drawable-hdpi/common_full_open_on_phone.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/fb_and_web_url.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/fb_and_web_url.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/tabstrip_selector.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/tabstrip_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_dark.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_light_pressed.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_light_pressed.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_media_route_on_2_mono_dark.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_media_route_on_2_mono_dark.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_light_focused.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_light_focused.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/cast_ic_notification_on.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-cast/8.3.0/res/drawable-hdpi/cast_ic_notification_on.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_scrubber_primary_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_plusone_medium_off_client.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-plus/8.3.0/res/drawable-hdpi/ic_plusone_medium_off_client.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_light_normal.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_light_normal.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_switch_to_on_mtrl_00001.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_textfield_search_activated_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_paste_mtrl_am_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_on_1_light.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_on_1_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/servise_selector_tab.xml",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/servise_selector_tab.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_switch_track_mtrl_alpha.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_switch_track_mtrl_alpha.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_switch_to_on_mtrl_00012.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/sales_selector_tab.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/sales_selector_tab.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_dark_focused.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_dark_focused.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/send_select.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/send_select.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_scrubber_control_off_mtrl_alpha.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_scrubber_control_off_mtrl_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/map_static_final.jpg",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/map_static_final.jpg"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_dark_focused.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_dark_focused.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_popup_background_mtrl_mult.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_popup_background_mtrl_mult.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/cast_ic_notification_0.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-cast/8.3.0/res/drawable-hdpi/cast_ic_notification_0.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/arrow_normal.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/arrow_normal.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_015.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_radio_to_on_mtrl_015.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/feedback_selector.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/feedback_selector.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/showroom.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/showroom.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/whats_new.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/whats_new.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_pressed_holo_light.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_pressed_holo_light.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/splash_white.jpg",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/splash_white.jpg"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_icon_light_pressed.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_icon_light_pressed.9.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/ic_cast_off_light.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/mediarouter-v7/22.2.0/res/drawable-hdpi/ic_cast_off_light.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/about_us.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/about_us.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_list_focused_holo.9.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_list_focused_holo.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/rp.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/rp.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_ic_menu_copy_mtrl_am_alpha.png"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/floating_call.png",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/drawable-hdpi/floating_call.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/top_bar_logo_resize.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/top_bar_logo_resize.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_015.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.1.1/res/drawable-hdpi/abc_btn_check_to_on_mtrl_015.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/download_complete.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/download_complete.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/s2.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/s2.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/applogo.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/applogo.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/servise_selector_tab.xml",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/drawable-hdpi/servise_selector_tab.xml"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_google_signin_btn_text_dark_normal.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_google_signin_btn_text_dark_normal.9.png"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/drawable-hdpi-v4/common_plus_signin_btn_text_dark_focused.9.png",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-base/8.3.0/res/drawable-hdpi/common_plus_signin_btn_text_dark_focused.9.png"
+    }
+]

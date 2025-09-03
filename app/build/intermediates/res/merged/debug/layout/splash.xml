@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" 
+
+    >
+
+    <android.support.v7.widget.Toolbar
+        android:id="@+id/action_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@drawable/top_menu">
+
+        <TextView
+            android:id="@+id/toolbar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="left"
+            android:text="Toolbar Title"
+            android:textSize="18dp" />
+
+    </android.support.v7.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#f2f2f2"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            >
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:scaleType="centerCrop"
+                android:layout_marginTop="10dp"
+                android:src="@drawable/about_one"/>
+
+            <TextView
+                android:id="@+id/about_text_one"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/abotus_text"
+                android:gravity="center"
+                android:textSize="15dp"
+                android:padding="10dp"
+                android:layout_marginTop="8dp"
+            />
+
+            <TextView
+                android:id="@+id/about_text_two"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/aboutus_textt"
+                android:gravity="center"
+                android:textSize="15dp"
+                android:padding="10dp"
+                android:layout_marginTop="2dp"
+                />
+
+            <TextView
+                android:id="@+id/about_text_three"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/aboutus_middle"
+                android:gravity="center"
+                android:textSize="15dp"
+                android:padding="10dp"
+                android:layout_marginTop="2dp"
+                />
+
+            <TextView
+                android:id="@+id/about_text_four"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="@string/aboutus_bottom"
+                android:gravity="center"
+                android:textSize="15dp"
+                android:padding="10dp"
+                android:layout_marginTop="2dp"
+                />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:scaleType="centerCrop"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="10dp"
+                android:src="@drawable/about_two"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

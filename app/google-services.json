@@ -1,0 +1,51 @@
+{
+  "project_info": {
+    "project_id": "mitsubishisecondphase",
+    "project_number": "262777397292",
+    "name": "MitsuBishiSecondPhase"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262777397292:android:10d26c7c7fa376f6",
+        "client_id": "android:com.example.mitsubishicar",
+        "client_type": 1,
+        "android_client_info": {
+          "package_name": "com.example.mitsubishicar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "262777397292-85cj0dmrdthp8821915bkhgohpkvohmb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mitsubishicar",
+            "certificate_hash": "0FF23FBF0B3D67A63587BA6EF3609113F6348C81"
+          }
+        }
+      ],
+      "api_key": [],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "cloud_messaging_service": {
+          "status": 1,
+          "apns_config": []
+        },
+        "appinvite_service": {
+          "status": 1,
+          "other_platform_oauth_client": []
+        },
+        "google_signin_service": {
+          "status": 2
+        },
+        "ads_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "client_info": [],
+  "ARTIFACT_VERSION": "1"
+}

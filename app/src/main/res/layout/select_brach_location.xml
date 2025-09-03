@@ -1,0 +1,72 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="280dp"
+
+    android:layout_gravity="center"
+    android:background="#323231"
+
+    >
+    
+
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:id="@+id/showroomButton"
+        android:layout_below="@+id/outlet_title"
+        android:weightSum="2"
+
+        android:padding="20dp"
+        >
+
+
+
+        <Button
+            android:id="@+id/buttonbranchOne"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:padding="1dp"
+            android:background="@drawable/dhanmondi"/>
+            <!--android:gravity="center"
+            android:text="Dhanmondi"
+            android:layout_weight="1"
+            android:textColor="#4b3c35"
+            android:textSize="21sp"
+
+            android:textStyle="bold"-->
+
+
+        <Button
+            android:id="@+id/buttonbranchTow"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="@drawable/chitagong"
+            android:padding="1dp"
+            />
+
+           <!-- android:layout_weight="1"
+            android:background="#ccffcc"
+            android:gravity="center"
+            android:text="Chittagong"
+
+            android:textColor="#4b3c35"
+            android:textSize="21sp"
+            android:textStyle="bold"-->
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:id="@+id/outlet_title"
+        android:layout_height="60dp"
+        android:background="#9F9FA1"
+        android:gravity="center"
+        android:text="SELECT SHOWROOM"
+        android:textColor="#1C1C1C"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+
+
+</RelativeLayout>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="600dp"
+    android:fillViewport="true"
+    android:orientation="vertical"
+    android:background="#f2f2f2"
+
+
+    >
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="50dp"
+
+
+
+        >
+
+        <EditText
+            android:id="@+id/queryname"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/small_back"
+            android:ems="10"
+            android:hint="FIRST NAME*"
+            android:padding="10dp"
+            android:textColor="#666666"
+            android:textColorHint="#666666">
+
+            <requestFocus />
+        </EditText>
+
+        <EditText
+            android:id="@+id/queryname_last"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/small_back"
+            android:textColor="#666666"
+            android:hint="LAST NAME*"
+            android:padding="10dp"
+            android:textColorHint="#666666">
+
+            <requestFocus />
+        </EditText>
+
+
+        <EditText
+            android:id="@+id/query_address"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/small_back"
+            android:textColor="#666666"
+            android:hint="ADDRESS*"
+            android:padding="10dp"
+            android:textColorHint="#666666">
+
+            <requestFocus />
+        </EditText>
+
+        <EditText
+            android:id="@+id/queryemail"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/small_back"
+            android:textColor="#666666"
+            android:padding="10dp"
+            android:hint="EMAIL*"
+            android:textColorHint="#666666"
+            />
+
+        <EditText
+            android:id="@+id/queryphoneNumber"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/small_back"
+            android:textColor="#666666"
+            android:hint="PHONE NUMBER*"
+            android:padding="10dp"
+            android:textColorHint="#666666"/>
+
+        <EditText
+            android:id="@+id/query_query"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/big_black"
+            android:textColor="#666666"
+            android:hint="QUERY*"
+            android:textColorHint="#666666"
+            android:padding="10dp"
+            android:lines="3" />
+
+        <Button
+            android:id="@+id/querybuttonsend"
+            android:layout_width="120dp"
+            android:layout_height="40dp"
+
+            android:layout_gravity="right"
+            android:layout_marginTop="20dp"
+
+            android:textColor="#ffffff"
+            android:background="@drawable/send_query"/>
+
+    </LinearLayout>
+</ScrollView>

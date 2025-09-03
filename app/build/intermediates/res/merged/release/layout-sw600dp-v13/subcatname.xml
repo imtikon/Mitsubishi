@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/list_item_selector"
+
+    >
+
+
+    <!--<ImageView
+        android:layout_width="150dp"
+        android:layout_height="80dp"
+        android:src="@drawable/carv5"
+        android:id="@+id/imageViewsubCat"
+        android:scaleType="fitXY"/>-->
+
+    <TextView
+        android:id="@+id/textViewsubCat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="30dp"
+        android:layout_marginTop="35dp"
+        android:text="Medium Text"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="@drawable/list_item_text"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_toLeftOf="@+id/txtView_arrow"
+        android:layout_marginRight="6dp"
+        android:src="@drawable/car" />
+
+    <ImageView
+        android:id="@+id/txtView_arrow"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignParentRight="true"
+        android:layout_marginTop="30dp"
+        android:src="@drawable/rightarrow_selector" />
+
+
+</RelativeLayout>

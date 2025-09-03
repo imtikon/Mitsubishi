@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/raw/car_engine.ogg",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/raw/car_engine.ogg"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/raw/car_engine.ogg",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/raw/car_engine.ogg"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/raw/car.ogg",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/src/main/res/raw/car.ogg"
+    },
+    {
+        "merged": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/res/merged/debug/raw/gtm_analytics",
+        "source": "/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-analytics/8.3.0/res/raw/gtm_analytics"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/raw/car.ogg",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/src/main/res/raw/car.ogg"
+    },
+    {
+        "merged": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/res/merged/debug/raw/gtm_analytics",
+        "source": "/home/rohan/workspace_studio/MitsubishiCar/app/build/intermediates/exploded-aar/com.google.android.gms/play-services-analytics/8.3.0/res/raw/gtm_analytics"
+    }
+]

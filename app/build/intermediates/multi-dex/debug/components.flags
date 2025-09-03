@@ -1,0 +1,107 @@
+-injars '/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/transforms/jarMerging/debug/jars/1/1f/combined.jar'
+-outjars '/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/multi-dex/debug/componentClasses.jar'
+
+-libraryjars /home/evan/Evan/android-studio/sdk/android-sdk-linux/build-tools/23.0.1/lib/shrinkedAndroid.jar
+
+-forceprocessing
+-dontoptimize
+-dontobfuscate
+-dontusemixedcaseclassnames
+-dontpreverify
+-dontwarn
+-printconfiguration '/home/evan/Downloads/MitsubishiCar (2)/app/build/intermediates/multi-dex/debug/components.flags'
+
+
+-keep class android.support.multidex.MultiDexApplication {
+    <init>();
+    void attachBaseContext(android.content.Context);
+}
+
+-keep class com.mobioapp.mitsubishi.Splash {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.PiccasoClick {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.MitsuBishiApp {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.Home {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.Cars {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.VideoLandscape {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.FaceTwit {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.Pdfread {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.WhatsNewFragment {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.Services {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.AboutUs {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.WhatsNewActivity {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.TalkToUs {
+    <init>();
+}
+
+-keep class com.mobioapp.mitsubishi.FeedBackAct {
+    <init>();
+}
+
+-keep class com.google.android.gms.measurement.AppMeasurementContentProvider {
+    <init>();
+}
+
+-keep class com.google.android.gms.measurement.AppMeasurementReceiver {
+    <init>();
+}
+
+-keep class com.google.android.gms.measurement.AppMeasurementService {
+    <init>();
+}
+
+-keep class com.google.android.gms.ads.AdActivity {
+    <init>();
+}
+
+-keep class com.google.android.gms.ads.purchase.InAppPurchaseActivity {
+    <init>();
+}
+
+-keep class com.google.android.gms.auth.api.signin.internal.SignInHubActivity {
+    <init>();
+}
+
+-keep public class * extends android.app.backup.BackupAgent {
+    <init>();
+}
+
+-keep public class * extends java.lang.annotation.Annotation {
+    <fields>;
+    <methods>;
+}
